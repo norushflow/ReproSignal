@@ -1,0 +1,3 @@
+local _, RS = ...
+-- A fresh install is idle. See examples/smoke-window.lua and docs/CLAUDE-CODE.md in the source.
+RS.plan = nil

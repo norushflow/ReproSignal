@@ -1,0 +1,13 @@
+# ReproSignal · first private playtest
+
+This is a development build. Do not upload it to an addon directory or to an addon marketplace without authorization. Copy `examples/smoke-window.lua` over the installed `Plan.generated.lua` on a dedicated developer install before starting. This sample tests ReproSignal itself; it does not claim to test the NoRushFlow ring menu yet.
+
+1. Copy only `addon/ReproSignal` into the selected game's `Interface/AddOns` and confirm ReproSignal is enabled. Log in or run `/reload`.
+2. The checklist should appear for the pending run. If it is closed, click the mint “RS” button on the minimap or type `/reprosignal`. Drag to reposition the button. Left-click opens or closes the checklist. Right-click reloads the UI outside combat. Select **Start test**. Mark the first step passed, then `/reload`.
+3. Check that the first result is retained; mark one step failed and leave another untouched. Click Finish. Confirm that it asks before marking pending steps not tested; choose Keep testing once, then finish and confirm. Check the final summary and click **Save & reload** (or reload manually). The button never reloads during combat. After reloading, /reprosignal should display the summary without starting a new run. The same completed pack should not open a new run.
+4. In the corresponding account's `SavedVariables/ReproSignal.lua`, verify the matching report: one pass, one failure and one skipped, correct build and plan ID. Verify character names and raw settings were not included by ReproSignal. Do not share the path publicly.
+5. For a second run use a new build or revision and verify that the previous report is still present. For the before/after display, change only the test build while keeping the same client build and plan revision. After finishing, the header shows both builds and each row shows its previous result. A skipped step is not counted as confirmation of a fix. Don't replace a test pack while another run is unfinished. To test Forever, repeat the same exercise on the separate Forever installation.
+
+Known limits: standalone UI, bounded steps and results, one active run, and no desktop app. No screenshots, uploads, chat captures or gameplay actions. Client version values target the same interface versions as current BuddyReport; actual compatibility must be checked in both clients. Findings are based on what's observed in the client, not on a green local unit test.
+
+Visual checks in both clients: verify the window fits at your usual UI scale, the header can be dragged, long rows wrap, the list scrolls, and colors are accompanied by text labels. Close and reopen with /reprosignal without losing your progress.

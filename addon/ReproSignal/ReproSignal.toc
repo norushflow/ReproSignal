@@ -1,0 +1,12 @@
+## Interface: 120107
+## Title: ReproSignal
+## Notes: Local, guided addon test runs.
+## Version: 0.1.4-alpha.1
+## SavedVariables: ReproSignalDB
+## X-Curse-Project-ID: 1860395
+## X-Wago-ID: j6jAr1NR
+
+Core.lua
+Plan.generated.lua
+UI.lua
+Minimap.lua
